@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "engine": "tilt-v3",
+  "version": "0.1.0",
+  "name": "Mary's Snowballs",
+  "genre": "Arcade",
+  "difficulty": "Easy",
+  "description": "First Snow: Mary challenges six playful winter rivals in a blue-hour snowy village.",
+  "instructions": "Hold the trigger or throw control, swing and release. Use the opposite arm or shield control to block. Hit presents for bonus points. Hold the Arcade return target to leave.",
+  "primary": "#284b76",
+  "secondary": "#f8d8ad",
+  "discoverable": true,
+  "cabinet": {
+    "form": "upright",
+    "screen": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "controls": {
+    "layout": "buttons",
+    "buttons": [
+      "Throw",
+      "Guard",
+      "Duck"
+    ]
+  },
+  "vr": "immersive",
+  "hands": false,
+  "display": "fullscreen",
+  "rating": "everyone",
+  "network": [],
+  "saveState": {
+    "version": 1
+  },
+  "preview": {
+    "file": "preview.zip",
+    "bytes": 41468,
+    "sha256": "053838c12230b69a186671180d630bd675fef9d84f368c2a12711f3c60ba5d2a"
+  },
+  "game": {
+    "file": "game.zip",
+    "bytes": 209359,
+    "sha256": "d9cd95ddd0aa0e8f9e16a9516200fbf9f8351daa1c4ff4d0ff0af24d54bb689f",
+    "entry": "index.html"
+  },
+  "attract": {
+    "file": "attract.mp4",
+    "bytes": 314793,
+    "sha256": "2f172fdbb27033d5b778c7c6ab9b9a97c69264b961d38ee10a9917d4a352ac69"
+  },
+  "gallery": {
+    "thumb": {
+      "file": "thumb.webp",
+      "bytes": 14210,
+      "sha256": "896a58218b8a6366516e9b146856bf43977eb6759c8de21cd5cb401e95907d76"
+    },
+    "lite": {
+      "file": "attract-lite.mp4",
+      "bytes": 221076,
+      "sha256": "1cbb73b43a6a47eed4cb0c22b1ead9679e5e55c653ce50237051ab2c78b509e5"
+    }
+  }
+}
